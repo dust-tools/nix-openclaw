@@ -43,11 +43,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1798081818,
-        "narHash": "sha256-Kk8gHEi4CO5mdO44afwa5Z0yftcRTPgtf19furIWVWM=",
+        "lastModified": 1798148286,
+        "narHash": "sha256-pOxA4wHATyf7DWnDEboWrOcFBqNsq3f2S/wZE8YbhZk=",
         "owner": "openclaw",
         "repo": "nix-steipete-tools",
-        "rev": "749f0fef7f42c36a98f90d7b4277189c0eb3cbc2",
+        "rev": "e50f2ac3b1aaad492fc780c51aa824724376a33e",
         "type": "github"
       },
       "original": {
